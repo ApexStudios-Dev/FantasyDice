@@ -16,13 +16,13 @@ repositories {
         }
     }*/
 
-    maven("https://maven.apexmodder.com/prs/Registree/pr48") {
+    maven("https://maven.apexmodder.com/prs/Registree/pr41") {
         content {
             includeModule("dev.apexstudios", "registree")
         }
     }
 
-    maven("https://maven.apexmodder.com/prs/ApexCore/pr108") {
+    maven("https://maven.apexmodder.com/prs/ApexCore/pr102") {
         content {
             includeModule("dev.apexstudios", "apexcore")
         }

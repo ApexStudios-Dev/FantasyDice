@@ -32,6 +32,3 @@ versionRange = "[26.4-alpha,27.1)"
 [dependencies.fantasydice.mc-publish]
 modrinth = "xl3myxch"
 curseforge = "550778"
-
-[[accessTransformers]]
-file = "META-INF/accesstransformer.cfg"
