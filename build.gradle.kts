@@ -9,20 +9,20 @@ group = "dev.apexstudios"
 neoForge.version = libs.versions.neoforge.get()
 
 repositories {
-    /*maven("https://prmaven.neoforged.net/NeoForge/pr3775") {
+    /*maven("https://prmaven.neoforged.net/NeoForge/pr3799") {
         content {
             includeModule("net.neoforged", "neoforge")
             includeModule("net.neoforged", "testframework")
         }
     }*/
 
-    maven("https://maven.apexmodder.com/prs/Registree/pr48") {
+    maven("https://maven.apexmodder.com/prs/Registree/pr41") {
         content {
             includeModule("dev.apexstudios", "registree")
         }
     }
 
-    maven("https://maven.apexmodder.com/prs/ApexCore/pr108") {
+    maven("https://maven.apexmodder.com/prs/ApexCore/pr102") {
         content {
             includeModule("dev.apexstudios", "apexcore")
         }
