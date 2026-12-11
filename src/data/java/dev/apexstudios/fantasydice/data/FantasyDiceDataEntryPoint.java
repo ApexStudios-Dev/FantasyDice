@@ -16,10 +16,10 @@ public final class FantasyDiceDataEntryPoint {
 
     public FantasyDiceDataEntryPoint(IEventBus modBus) {
         modBus.addListener(GatherDataEvent.Client.class, event -> {
-            event.createProvider(output -> DataGenUtil.metadata(output, PACK_DESC, PackType.SERVER_DATA));
-            event.createProvider(LangProvider::new);
-            event.createProvider(ModelProvider::new);
-            event.createProvider(ItemTagProvider::new);
+            event.addProvider(output -> DataGenUtil.metadata(output, PACK_DESC, PackType.SERVER_DATA));
+            event.addProvider(LangProvider::new);
+            event.addProvider(ModelProvider::new);
+            event.addProvider(ItemTagProvider::new);
         });
 
         modBus.addListener(GatherDataRegistryEntriesEvent.class, event -> event
