@@ -19,10 +19,10 @@ pluginManagement {
 
 dependencyResolutionManagement {
     versionCatalogs.create("libs") {
-        version("neoforge", "26.4.0.13-beta-pr-3799-pr-fix-client-defreg")
+        version("neoforge", "26.4.0.15-beta")
 
-        library("registree", "dev.apexstudios", "registree").version("26.4.2-beta-pr-48")
-        library("apexcore", "dev.apexstudios", "apexcore").version("26.4.4-beta-pr-108")
+        library("registree", "dev.apexstudios", "registree").version("26.4.4-beta-pr-48")
+        library("apexcore", "dev.apexstudios", "apexcore").version("26.4.5-beta-pr-108")
         bundle("apexcore", listOf("registree", "apexcore"))
     }
 }

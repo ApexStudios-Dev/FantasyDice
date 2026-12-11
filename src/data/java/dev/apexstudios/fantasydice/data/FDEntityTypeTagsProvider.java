@@ -14,6 +14,6 @@ final class FDEntityTypeTagsProvider extends EntityTypeTagsProvider {
 
     @Override
     protected void addTags(HolderLookup.Provider registries) {
-        tag(Tags.EntityTypes.CAPTURING_NOT_SUPPORTED).add(FantasyDice.DICE_ENTITY.getKey());
+        tag(Tags.EntityTypes.CAPTURING_NOT_SUPPORTED).add(FantasyDice.DICE_ENTITY.key());
     }
 }
