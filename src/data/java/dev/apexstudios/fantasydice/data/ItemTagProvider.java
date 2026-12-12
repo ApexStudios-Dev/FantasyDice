@@ -11,7 +11,7 @@ import net.minecraft.world.item.Item;
 
 final class ItemTagProvider extends TagsProvider<Item> {
     ItemTagProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
-        super(output, Registries.ITEM, lookupProvider, FantasyDice.ID);
+        super(output, Registries.ITEM, lookupProvider);
     }
 
     @Override
