@@ -11,7 +11,7 @@ import net.neoforged.neoforge.common.Tags;
 
 final class FDEntityTypeTagsProvider extends TagsProvider<EntityType<?>> {
     FDEntityTypeTagsProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
-        super(output, Registries.ENTITY_TYPE, lookupProvider, FantasyDice.ID);
+        super(output, Registries.ENTITY_TYPE, lookupProvider);
     }
 
     @Override

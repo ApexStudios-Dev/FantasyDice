@@ -8,7 +8,7 @@ import net.minecraft.data.PackOutput;
 
 final class FDModelProvider extends ModelProvider {
     FDModelProvider(PackOutput output) {
-        super(output, FantasyDice.ID);
+        super(output);
     }
 
     @Override
