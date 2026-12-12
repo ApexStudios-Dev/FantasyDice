@@ -22,7 +22,7 @@ dependencyResolutionManagement {
         version("neoforge", "26.4.0.24-beta")
 
         library("registree", "dev.apexstudios", "registree").version("26.4.11-beta-pr-41")
-        library("apexcore", "dev.apexstudios", "apexcore").version("26.4.16-beta-pr-102")
+        library("apexcore", "dev.apexstudios", "apexcore").version("26.4.17-beta-pr-102")
         bundle("apexcore", listOf("registree", "apexcore"))
     }
 }
