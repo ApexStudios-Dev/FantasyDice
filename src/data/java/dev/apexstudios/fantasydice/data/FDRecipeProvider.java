@@ -21,7 +21,7 @@ final class FDRecipeProvider extends RecipeProvider {
     @Override
     protected void buildRecipes() {
         recipe("wooden", ItemTags.PLANKS);
-        recipe("stone", Tags.Items.STONES);
+        recipe("stone", Tags.BlockItems.STONES.item());
         recipe("bone", Tags.Items.BONES);
         recipe("iron", Tags.Items.INGOTS_IRON);
         recipe("golden", Tags.Items.INGOTS_GOLD);

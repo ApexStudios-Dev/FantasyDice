@@ -8,7 +8,7 @@ import net.neoforged.neoforge.common.data.LanguageProvider;
 
 final class FDLanguageProvider extends LanguageProvider {
     FDLanguageProvider(PackOutput output) {
-        super(output, FantasyDice.ID, "en_us");
+        super(output, "en_us");
     }
 
     @Override

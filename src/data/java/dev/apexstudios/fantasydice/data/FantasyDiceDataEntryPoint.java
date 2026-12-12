@@ -15,10 +15,10 @@ import net.neoforged.neoforge.data.event.GatherDataRegistryEntriesEvent;
 public final class FantasyDiceDataEntryPoint {
     public FantasyDiceDataEntryPoint(IEventBus modBus) {
         modBus.addListener(GatherDataEvent.Client.class, event -> {
-            event.createProvider(FDLanguageProvider::new);
-            event.createProvider(FDModelProvider::new);
-            event.createProvider(FDEntityTypeTagsProvider::new);
-            event.createProvider(output -> ApexUtil.createMetadataProvider(output, Component.literal("Fantasy's Dice resources"), PackType.SERVER_DATA));
+            event.addProvider(FDLanguageProvider::new);
+            event.addProvider(FDModelProvider::new);
+            event.addProvider(FDEntityTypeTagsProvider::new);
+            event.addProvider(output -> ApexUtil.createMetadataProvider(output, Component.literal("Fantasy's Dice resources"), PackType.SERVER_DATA));
         });
 
         modBus.addListener(GatherDataRegistryEntriesEvent.class, event -> event

@@ -19,5 +19,5 @@ jobs:
       java-vendor: temurin
       artifact-id: fantasydice
       display-name: Fantasy's Dice
-      use-self-runner: false
+      use-self-runner: true
       build-task: ':build'
